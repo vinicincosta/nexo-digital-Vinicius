@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Usuário - Nexo Digital</title>
+    <link rel="stylesheet" href="../css/estilo.css" />
+  </head>
+  <body>
+    <header class="topo">
+      <div class="topo-conteudo">
+        <a class="marca" href="inicio.php">
+          <img class="marca-logo" src="../img/logo.svg" alt="" />
+          <span>Nexo<small> Digital</small></span>
+        </a>
+
+        <button
+          class="btn-menu"
+          id="btn-menu"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          Menu
+        </button>
+
+        <nav class="menu" id="menu-principal" aria-label="Menu principal">
+          <a class="menu-link ativo" href="inicio.php">Início</a>
+          <a class="menu-link" href="quemsomos.php">Quem somos</a>
+          <a class="menu-link" href="clientes.php">Clientes</a>
+          <a class="menu-link" href="usuarios.php">Usuários</a>
+          <a class="menu-link" href="site_exemplos_api.php">Sites de exemplo</a>
+          <a
+            class="menu-link"
+            href="https://github.com/vinicincosta?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Portfólio &#8599;
+          </a>
+          <a class="menu-link sair" href="logout.php">Sair (#usuario)</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="conteudo">
+      <h1 class="titulo">#titulo</h1>
+      <p class="subtitulo">
+        Este usuário poderá entrar no sistema com o e-mail e a senha abaixo.
+      </p>
+
+      <div class="mensagem #classe">#mensagem</div>
+
+      <section class="cartao estreito">
+        <form id="form-usuario" action="#acao" method="post" novalidate>
+          <!-- botão invisível: faz o Enter em qualquer campo GRAVAR -->
+          <button class="oculto" type="submit" name="bGravar" tabindex="-1">
+            Gravar
+          </button>
+
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input
+              id="nome"
+              name="nome"
+              placeholder="Informe o nome completo"
+              autocomplete="name"
+              value="#v_nome"
+            />
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail (usado no login)</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="nome@empresa.com"
+              autocomplete="off"
+              #email_readonly
+              value="#v_email"
+            />
+          </div>
+
+          <div class="campo">
+            <label for="senha">Senha</label>
+            <input
+              id="senha"
+              name="senha"
+              type="password"
+              placeholder="mínimo de 6 caracteres, com letras e números"
+              autocomplete="new-password"
+            />
+          </div>
+
+          <div class="acoes-form">
+            <button class="btn" type="submit" name="bGravar">#rotulo</button>
+            <a class="btn btn-contorno" href="usuarios.php">Cancelar</a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <p>Nexo Digital - Sites e sistemas sob medida. Projeto acadêmico.</p>
+    </footer>
+
+    <script type="module" src="../ts/dist/usuarios.js"></script>
+  </body>
+</html>

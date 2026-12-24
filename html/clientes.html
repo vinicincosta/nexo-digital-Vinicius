@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clientes - Nexo Digital</title>
+    <link rel="stylesheet" href="../css/estilo.css?v=2" />
+  </head>
+
+  <body>
+    <!-- MENU PRINCIPAL -->
+    <header class="topo">
+      <div class="topo-conteudo">
+        <a class="marca" href="inicio.php">
+          <img class="marca-logo" src="../img/logo.svg" alt="" />
+          <span>Nexo<small> Digital</small></span>
+        </a>
+
+        <button
+          class="btn-menu"
+          id="btn-menu"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          Menu
+        </button>
+
+        <nav class="menu" id="menu-principal" aria-label="Menu principal">
+          <a class="menu-link ativo" href="inicio.php">Início</a>
+          <a class="menu-link" href="quemsomos.php">Quem somos</a>
+          <a class="menu-link" href="clientes.php">Clientes</a>
+          <a class="menu-link" href="usuarios.php">Usuários</a>
+          <a class="menu-link" href="site_exemplos_api.php">Sites de exemplo</a>
+          <a
+            class="menu-link"
+            href="https://github.com/vinicincosta?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Portfólio &#8599;
+          </a>
+          <a class="menu-link sair" href="logout.php">Sair (#usuario)</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main class="conteudo">
+      <h1 class="titulo">Clientes cadastrados</h1>
+
+      <p class="subtitulo">
+        Gerencie e consulte os clientes registrados no sistema.
+      </p>
+
+      <section class="cartao">
+        <div class="clientes-cabecalho">
+          <div>
+            <h2>Lista de clientes</h2>
+            <p>Informações dos clientes cadastrados.</p>
+          </div>
+
+          <a href="cadastro_cliente.php" class="btn"> + Novo cliente </a>
+        </div>
+
+        <div class="clientes-tabela-container">
+          <table class="clientes-tabela">
+            <thead>
+              <tr>
+                <th>CPF</th>
+                <th>Nome</th>
+                <th>Empresa</th>
+                <th>E-mail</th>
+                <th>Telefone</th>
+                <th>Tipo de site</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              #tabela
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+      <p>Nexo Digital - Sites e sistemas sob medida. Projeto acadêmico.</p>
+    </footer>
+
+    <script src="../js/menu.js"></script>
+  </body>
+</html>

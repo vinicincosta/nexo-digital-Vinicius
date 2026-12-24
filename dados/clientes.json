@@ -1,0 +1,26 @@
+{
+    "09876543234": {
+        "nome": "Vin\u00edcius Gon\u00e7alves Costa",
+        "empresa": "Intersolid",
+        "email": "viniciusgcosta2603@gmail.com",
+        "telefone": "16846578943",
+        "tipo": "empresa estoque",
+        "endereco": "Rua Prudente de Moraes",
+        "numero": "554",
+        "bairro": "Centroo",
+        "cidade": "Guararapes",
+        "estado": "SP"
+    },
+    "34568967543": {
+        "nome": "Andr\u00e9",
+        "empresa": "Grafica Mo\u00e7o",
+        "email": "andre@a.com",
+        "telefone": "28465849576",
+        "tipo": "Loja virtual",
+        "endereco": "Prudente de Moraes",
+        "numero": "343",
+        "bairro": "Centro",
+        "cidade": "Guararapes",
+        "estado": "SP"
+    }
+}
